@@ -1,0 +1,8 @@
+python-telegram-bot==20.6
+asyncio
+logging
+json5
+datetime
+typing
+requests
+aiohttp

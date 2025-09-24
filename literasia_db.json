@@ -1,0 +1,491 @@
+{
+  "users": {
+    "123456789": {
+      "username": "contoh_user",
+      "level": 3,
+      "poin_baca": 45,
+      "koin_kata": 28,
+      "batu_kebijaksanaan": 2,
+      "buildings": {
+        "perpustakaan_kecil": {
+          "level": 2,
+          "last_collected": "2025-09-25T10:30:00.000000"
+        },
+        "toko_buku": {
+          "level": 1,
+          "last_collected": "2025-09-25T09:15:00.000000"
+        }
+      },
+      "last_active": "2025-09-25T12:45:30.123456",
+      "reading_streak": 5,
+      "quiz_streak": 3,
+      "total_reads": 12,
+      "total_quizzes": 8,
+      "achievements": [
+        "first_read",
+        "first_quiz",
+        "first_building",
+        "reading_streak_5"
+      ]
+    },
+    "987654321": {
+      "username": "pemain_baru",
+      "level": 1,
+      "poin_baca": 15,
+      "koin_kata": 0,
+      "batu_kebijaksanaan": 0,
+      "buildings": {},
+      "last_active": "2025-09-25T08:00:00.000000",
+      "reading_streak": 0,
+      "quiz_streak": 0,
+      "total_reads": 0,
+      "total_quizzes": 0,
+      "achievements": []
+    },
+    "8196030152": {
+      "username": "Candra",
+      "level": 1,
+      "poin_baca": 15,
+      "koin_kata": 0,
+      "batu_kebijaksanaan": 0,
+      "buildings": {
+        "perpustakaan_kecil": {
+          "level": 1,
+          "last_collected": "2025-09-25T03:01:32.415716"
+        }
+      },
+      "last_active": "2025-09-25T03:01:23.654369",
+      "reading_streak": 2,
+      "quiz_streak": 0,
+      "total_reads": 2,
+      "total_quizzes": 0,
+      "achievements": []
+    }
+  },
+  "global_stats": {
+    "total_reads": 158,
+    "total_quizzes": 89,
+    "total_players": 2,
+    "total_cities_built": 12,
+    "most_popular_building": "perpustakaan_kecil",
+    "average_level": 2.0,
+    "top_reader": {
+      "user_id": "123456789",
+      "username": "contoh_user",
+      "total_reads": 12
+    },
+    "top_quiz_master": {
+      "user_id": "123456789",
+      "username": "contoh_user",
+      "total_quizzes": 8
+    }
+  },
+  "content": {
+    "reading_articles": [
+      {
+        "id": "article_001",
+        "title": "Sejarah Literasi Dunia",
+        "category": "Sejarah",
+        "content": "Literasi berasal dari bahasa Latin 'literatus' yang berarti 'ditandai dengan huruf'. Kemampuan membaca dan menulis pertama kali dikembangkan oleh bangsa Sumeria sekitar 3200 SM dengan sistem tulisan cuneiform. Perkembangan literasi kemudian menyebar ke Mesir dengan hieroglif, lalu ke Yunani dan Romawi yang mengembangkan alfabet modern.",
+        "points": 5,
+        "difficulty": "mudah",
+        "tags": [
+          "sejarah",
+          "literasi",
+          "peradaban"
+        ],
+        "read_count": 45
+      },
+      {
+        "id": "article_002",
+        "title": "Manfaat Membaca untuk Kesehatan Mental",
+        "category": "Kesehatan",
+        "content": "Membaca secara rutin dapat meningkatkan fungsi otak, mengurangi stres hingga 68%, meningkatkan kosa kata, dan memperpanjang umur. Penelitian dari University of Sussex menunjukkan bahwa membaca hanya 6 menit dapat memperlambat detak jantung dan mengurangi ketegangan otot. Membaca 30 menit per hari dapat menambah 2 tahun harapan hidup menurut studi Yale University.",
+        "points": 4,
+        "difficulty": "mudah",
+        "tags": [
+          "kesehatan",
+          "mental",
+          "otak"
+        ],
+        "read_count": 38
+      },
+      {
+        "id": "article_003",
+        "title": "Perpustakaan Alexandria: Keajaiban Dunia Kuno",
+        "category": "Sejarah",
+        "content": "Perpustakaan Alexandria adalah salah satu perpustakaan terbesar dan terpenting di dunia kuno. Didirikan pada abad ke-3 SM oleh Ptolemy I, perpustakaan ini menjadi pusat pembelajaran dan penelitian yang menarik para cendekiawan dari seluruh dunia. Diperkirakan menyimpan 400.000-700.000 gulungan papirus yang berisi karya-karya terbaik dari peradaban Yunani, Mesir, dan dunia kuno lainnya.",
+        "points": 6,
+        "difficulty": "sedang",
+        "tags": [
+          "sejarah",
+          "perpustakaan",
+          "alexandria",
+          "pengetahuan"
+        ],
+        "read_count": 29
+      },
+      {
+        "id": "article_004",
+        "title": "Teknologi Digital dan Masa Depan Literasi",
+        "category": "Teknologi",
+        "content": "Era digital telah mengubah cara kita membaca dan menulis. E-book, audiobook, dan platform digital seperti blog dan media sosial menciptakan bentuk literasi baru. Digital literacy kini menjadi keterampilan penting abad 21. Namun, penelitian menunjukkan bahwa membaca di kertas masih lebih efektif untuk pemahaman mendalam dibanding layar digital.",
+        "points": 5,
+        "difficulty": "sedang",
+        "tags": [
+          "teknologi",
+          "digital",
+          "masa_depan",
+          "literasi"
+        ],
+        "read_count": 22
+      },
+      {
+        "id": "article_005",
+        "title": "Sastra Indonesia: Kekayaan Budaya Nusantara",
+        "category": "Sastra",
+        "content": "Sastra Indonesia memiliki sejarah panjang dari masa klasik hingga modern. Dimulai dari sastra lisan seperti pantun dan syair, berkembang ke sastra Melayu klasik, lalu sastra modern dengan tokoh seperti Chairil Anwar, Pramoedya Ananta Toer, dan Taufiq Ismail. Karya sastra Indonesia telah diterjemahkan ke berbagai bahasa dan diakui dunia internasional.",
+        "points": 4,
+        "difficulty": "mudah",
+        "tags": [
+          "sastra",
+          "indonesia",
+          "budaya",
+          "sejarah"
+        ],
+        "read_count": 31
+      }
+    ],
+    "quiz_questions": [
+      {
+        "id": "quiz_001",
+        "category": "Literasi Dasar",
+        "question": "Apa arti kata 'literasi' dalam bahasa Latin?",
+        "options": [
+          "Ditandai dengan huruf",
+          "Kemampuan berpikir",
+          "Belajar membaca",
+          "Menulis indah"
+        ],
+        "correct": 0,
+        "explanation": "Literasi berasal dari kata Latin 'literatus' yang berarti 'ditandai dengan huruf' atau 'melek huruf'.",
+        "reward": 3,
+        "difficulty": "mudah",
+        "used_count": 67
+      },
+      {
+        "id": "quiz_002",
+        "category": "Kosa Kata",
+        "question": "Sinonim dari kata 'pustaka' adalah:",
+        "options": [
+          "Buku",
+          "Perpustakaan",
+          "Bacaan",
+          "Literatur"
+        ],
+        "correct": 1,
+        "explanation": "Pustaka dan perpustakaan memiliki arti yang sama, yaitu kumpulan buku atau tempat menyimpan buku.",
+        "reward": 2,
+        "difficulty": "mudah",
+        "used_count": 52
+      },
+      {
+        "id": "quiz_003",
+        "category": "Antonim",
+        "question": "Manakah yang merupakan antonim dari 'literasi'?",
+        "options": [
+          "Pendidikan",
+          "Buta huruf",
+          "Pengetahuan",
+          "Pembelajaran"
+        ],
+        "correct": 1,
+        "explanation": "Buta huruf adalah kebalikan dari literasi, yaitu ketidakmampuan membaca dan menulis.",
+        "reward": 3,
+        "difficulty": "mudah",
+        "used_count": 43
+      },
+      {
+        "id": "quiz_004",
+        "category": "Sejarah Literasi",
+        "question": "Bangsa mana yang pertama kali mengembangkan sistem tulisan cuneiform?",
+        "options": [
+          "Mesir Kuno",
+          "Yunani Kuno",
+          "Sumeria",
+          "Romawi"
+        ],
+        "correct": 2,
+        "explanation": "Bangsa Sumeria mengembangkan tulisan cuneiform sekitar 3200 SM, yang merupakan salah satu sistem tulisan tertua di dunia.",
+        "reward": 4,
+        "difficulty": "sedang",
+        "used_count": 28
+      },
+      {
+        "id": "quiz_005",
+        "category": "Kesehatan",
+        "question": "Berdasarkan penelitian, membaca dapat mengurangi stres hingga berapa persen?",
+        "options": [
+          "45%",
+          "52%",
+          "68%",
+          "73%"
+        ],
+        "correct": 2,
+        "explanation": "Penelitian dari University of Sussex menunjukkan membaca dapat mengurangi stres hingga 68%.",
+        "reward": 3,
+        "difficulty": "sedang",
+        "used_count": 35
+      },
+      {
+        "id": "quiz_006",
+        "category": "Sastra Indonesia",
+        "question": "Siapa penulis novel 'Bumi Manusia'?",
+        "options": [
+          "Chairil Anwar",
+          "Pramoedya Ananta Toer",
+          "Taufiq Ismail",
+          "Sutan Takdir Alisjahbana"
+        ],
+        "correct": 1,
+        "explanation": "Novel 'Bumi Manusia' ditulis oleh Pramoedya Ananta Toer sebagai bagian dari Tetralogi Pulau Buru.",
+        "reward": 4,
+        "difficulty": "sedang",
+        "used_count": 19
+      }
+    ]
+  },
+  "events": {
+    "active_events": [
+      {
+        "id": "habit_of_words_september",
+        "name": "Habit of Words September",
+        "description": "Baca 3 artikel setiap hari selama September untuk hadiah spesial!",
+        "type": "reading_challenge",
+        "start_date": "2025-09-01T00:00:00.000000",
+        "end_date": "2025-09-30T23:59:59.999999",
+        "target": {
+          "daily_reads": 3,
+          "total_days": 30
+        },
+        "rewards": {
+          "daily": {
+            "poin_baca": 5,
+            "koin_kata": 2
+          },
+          "weekly": {
+            "batu_kebijaksanaan": 3
+          },
+          "completion": {
+            "batu_kebijaksanaan": 20,
+            "special_building": "monumen_kebiasaan_kata"
+          }
+        },
+        "participants": [
+          "123456789"
+        ],
+        "status": "active"
+      }
+    ],
+    "past_events": [
+      {
+        "id": "literasi_nasional_2025",
+        "name": "Pekan Literasi Nasional",
+        "description": "Event spesial memperingati Hari Literasi Internasional",
+        "type": "quiz_marathon",
+        "start_date": "2025-09-08T00:00:00.000000",
+        "end_date": "2025-09-14T23:59:59.999999",
+        "status": "completed",
+        "total_participants": 156,
+        "winner": {
+          "user_id": "123456789",
+          "username": "contoh_user",
+          "score": 450
+        }
+      }
+    ]
+  },
+  "achievements": {
+    "available_achievements": [
+      {
+        "id": "first_read",
+        "name": "Pembaca Pemula",
+        "description": "Baca artikel pertamamu",
+        "icon": "📖",
+        "reward": {
+          "batu_kebijaksanaan": 1
+        },
+        "requirement": {
+          "total_reads": 1
+        }
+      },
+      {
+        "id": "first_quiz",
+        "name": "Penantang Pertama",
+        "description": "Selesaikan kuis pertamamu",
+        "icon": "🧠",
+        "reward": {
+          "batu_kebijaksanaan": 1
+        },
+        "requirement": {
+          "total_quizzes": 1
+        }
+      },
+      {
+        "id": "first_building",
+        "name": "Arsitek Pemula",
+        "description": "Bangun bangunan pertamamu",
+        "icon": "🏗️",
+        "reward": {
+          "batu_kebijaksanaan": 2
+        },
+        "requirement": {
+          "buildings_built": 1
+        }
+      },
+      {
+        "id": "reading_streak_5",
+        "name": "Konsisten",
+        "description": "Baca selama 5 hari berturut-turut",
+        "icon": "🔥",
+        "reward": {
+          "batu_kebijaksanaan": 3,
+          "poin_baca": 10
+        },
+        "requirement": {
+          "reading_streak": 5
+        }
+      },
+      {
+        "id": "reading_streak_10",
+        "name": "Rajin Membaca",
+        "description": "Baca selama 10 hari berturut-turut",
+        "icon": "📚",
+        "reward": {
+          "batu_kebijaksanaan": 5,
+          "poin_baca": 25
+        },
+        "requirement": {
+          "reading_streak": 10
+        }
+      },
+      {
+        "id": "quiz_master",
+        "name": "Master Kuis",
+        "description": "Jawab 50 kuis dengan benar",
+        "icon": "🎓",
+        "reward": {
+          "batu_kebijaksanaan": 10,
+          "koin_kata": 50
+        },
+        "requirement": {
+          "total_quizzes": 50
+        }
+      },
+      {
+        "id": "city_builder",
+        "name": "Pembangun Kota",
+        "description": "Bangun semua jenis bangunan",
+        "icon": "🏙️",
+        "reward": {
+          "batu_kebijaksanaan": 15
+        },
+        "requirement": {
+          "unique_buildings": 4
+        }
+      },
+      {
+        "id": "bookworm",
+        "name": "Kutu Buku",
+        "description": "Baca 100 artikel",
+        "icon": "🐛",
+        "reward": {
+          "batu_kebijaksanaan": 20,
+          "special_title": "Kutu Buku Sejati"
+        },
+        "requirement": {
+          "total_reads": 100
+        }
+      }
+    ]
+  },
+  "settings": {
+    "notification_settings": {
+      "daily_reminder": true,
+      "event_notifications": true,
+      "achievement_alerts": true,
+      "streak_warnings": true
+    },
+    "game_balance": {
+      "reading_base_points": 3,
+      "quiz_base_reward": 2,
+      "streak_bonus_multiplier": 1.2,
+      "level_up_threshold": 20,
+      "building_cost_multiplier": 1.5
+    },
+    "content_rotation": {
+      "daily_articles": 3,
+      "daily_quizzes": 5,
+      "featured_content_refresh": "weekly"
+    }
+  },
+  "leaderboards": {
+    "top_readers": [
+      {
+        "rank": 1,
+        "user_id": "123456789",
+        "username": "contoh_user",
+        "total_reads": 12,
+        "level": 3
+      },
+      {
+        "rank": 2,
+        "user_id": "987654321",
+        "username": "pemain_baru",
+        "total_reads": 0,
+        "level": 1
+      }
+    ],
+    "top_quiz_masters": [
+      {
+        "rank": 1,
+        "user_id": "123456789",
+        "username": "contoh_user",
+        "total_quizzes": 8,
+        "accuracy": 87.5
+      },
+      {
+        "rank": 2,
+        "user_id": "987654321",
+        "username": "pemain_baru",
+        "total_quizzes": 0,
+        "accuracy": 0
+      }
+    ],
+    "top_builders": [
+      {
+        "rank": 1,
+        "user_id": "123456789",
+        "username": "contoh_user",
+        "buildings_count": 2,
+        "total_levels": 3
+      },
+      {
+        "rank": 2,
+        "user_id": "987654321",
+        "username": "pemain_baru",
+        "buildings_count": 0,
+        "total_levels": 0
+      }
+    ]
+  },
+  "metadata": {
+    "database_version": "1.0.0",
+    "created_date": "2025-09-25T00:00:00.000000",
+    "last_backup": "2025-09-25T12:00:00.000000",
+    "total_users": 2,
+    "active_users_today": 1,
+    "server_status": "online",
+    "maintenance_mode": false
+  }
+}
